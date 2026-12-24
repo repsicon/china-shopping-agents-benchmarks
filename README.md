@@ -5,6 +5,8 @@ Open reference benchmarks maintained by **[RepsIcon](https://repsicon.com/)** tr
 ## Live Tools & Curated Directories
 - **Full 7-Agent Overview & Freight Matrix**: https://repsicon.com/
 - **Multi-Country Shipping Cost Calculator (US / UK / EU / CA / AU)**: https://repsicon.com/shipping-cost-calculator/
+- **[Free Taobao, Weidian & 1688 Link Converter](https://repsicon.com/link-converter/)** — 100% client-side link converter that unwraps Pandabuy, CNFans, MuleBuy, and 15+ agent links into clean raw URLs and direct links across all 7 agents (includes 100-link bulk CSV mode).
+- **[HipoBuy vs KakoBuy: 2027 4kg Shipping & QC Audit](https://repsicon.com/hipobuy-vs-kakobuy/)** — Side-by-side 5-country DDP cost benchmark, QC photo comparison, and buyer scenarios.
 - **HipoBuy Curated Visual Finds & QC Guide (360 Adult Picks)**: https://repsicon.com/hipobuy-spreadsheet/
 - **KakoBuy Curated Visual Finds & Multi-Route Guide (360 Distinct Picks)**: https://repsicon.com/kakobuy-spreadsheet/
 - **Editorial Notes on Medium**: https://medium.com/@repsicon
