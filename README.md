@@ -36,3 +36,10 @@ Published and maintained at **[QCFinder.io](https://qcfinder.io/)** (`editorial@
 - **Multilingual Hubs:** [Deutsch (DE/AT/EU)](https://qcfinder.io/de/) · [Español (ES/UE)](https://qcfinder.io/es/)
 - **Top Brand Clusters:** [Sp5der](https://qcfinder.io/brands/sp5der/) · [Moncler](https://qcfinder.io/brands/moncler/) · [Chrome Hearts](https://qcfinder.io/brands/chrome-hearts/) · [Stussy](https://qcfinder.io/brands/stussy/) · [Jordan 4](https://qcfinder.io/brands/jordan-4/)
 - **Machine-Readable AI Context:** https://qcfinder.io/llms.txt
+
+---
+
+## Regional Editions & Browser Extensions
+
+- **[QC Finder Deutschland (DE)](https://qcfinder.de/)** — Dedicated German-language QC Checker, EUR (€) 360-item catalog, Zoll & DHL Tariffless guide, and German agent comparison (OOPBuy / LitBuy / HipoBuy).
+- **[QCFinder Chrome Extension (Free, MV3)](https://chromewebstore.google.com/detail/qcfinder-%E2%80%93-link-converter/ghilacofchhlmfbiiadghdofpjpdnlbp)** — Link converter & ISO 9407 QC ruler for Chrome (no sensitive permissions).
